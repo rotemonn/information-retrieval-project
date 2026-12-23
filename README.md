@@ -3,6 +3,7 @@
 Final project of the Information Retrieval course.
 
 Server: http://104.154.146.89:8080
+
 Bucket with all the index data: gs://ir-bucket-322991910
 
 ## Files
